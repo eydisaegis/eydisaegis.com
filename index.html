@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eydís Ægis – verkfærin sem mig vantar</title>
+<meta name="description" content="Lítil vefforrit fyrir heimilið, fótboltamótin og lífið á Akranesi.">
+<meta property="og:title" content="Eydís Ægis">
+<meta property="og:description" content="Ég smíða verkfærin sem mig vantar.">
+<meta property="og:image" content="https://eydisaegis.com/img/skagadagskra.jpg">
+<meta name="theme-color" content="#F3F6F4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F3F6F4;color:#15211D;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#0D5547}a:hover{color:#083B31}
+a:focus-visible{outline:3px solid #0D5547;outline-offset:3px;border-radius:4px}
+.page{padding:72px 24px 64px}
+.wrap{max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:88px}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;font-weight:600;margin:0}
+header{display:flex;flex-direction:column;gap:20px;max-width:760px}
+.eyebrow{margin:0;font-size:15px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0D5547}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.1;letter-spacing:-.02em}
+.lead{margin:0;font-size:19px;line-height:1.6;color:#44524D}
+h2{font-size:28px;letter-spacing:-.01em}
+.projects{display:flex;flex-direction:column;gap:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.card{background:#fff;border:1px solid #DDE4E0;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:2/1;object-fit:cover;display:block;background:#E4EBE7}
+.body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex-grow:1}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h3{font-size:21px}
+.pill{font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.open{background:#D7EDE6;color:#083B31}
+.closed{background:#E9ECEA;color:#44524D}
+.card p{margin:0;font-size:16px;line-height:1.55;color:#44524D;flex-grow:1}
+.go{font-size:16px;font-weight:600;padding:10px 0;text-underline-offset:4px}
+.note{font-size:15px;padding:10px 0;color:#5B6964}
+footer{border-top:1px solid #CBD5D0;padding-top:40px;display:flex;flex-direction:column;gap:14px;max-width:640px}
+footer p{margin:0;font-size:17px;line-height:1.6;color:#44524D}
+.mail{font-size:18px;font-weight:600;padding:10px 0;align-self:flex-start}
+@media (max-width:600px){.page{padding:48px 20px}.wrap{gap:64px}}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="wrap">
+
+<header>
+<p class="eyebrow">Eydís Ægis · Akranes</p>
+<h1>Ég smíða verkfærin sem mig vantar.</h1>
+<p class="lead">Lítil vefforrit fyrir heimilið, fótboltamótin og lífið á Akranesi.</p>
+</header>
+
+<main class="projects">
+<h2>Verkefni</h2>
+<div class="grid">
+
+<article class="card">
+<img src="img/skagadagskra.jpg" width="1200" height="559" alt="Skagadagskrá á spjaldtölvu við hlið lítils vita">
+<div class="body">
+<div class="top"><h3>Skagadagskrá</h3><span class="pill open">Opið</span></div>
+<p>Bíó, tónleikar, sýningar og aðrir viðburðir á Akranesi næstu 30 daga, á einum stað.</p>
+<a class="go" href="https://skagadagskra.eydisaegis.com">Opna Skagadagskrá</a>
+</div>
+</article>
+
+<article class="card">
+<img src="img/motssnidmat.jpg" width="1200" height="558" loading="lazy" alt="Mótsdagskrá á síma við hlið fótbolta og vallarkorts">
+<div class="body">
+<div class="top"><h3>Mótssniðmát</h3><span class="pill closed">Lokað</span></div>
+<p>Leikjadagskrá fótboltamóts í símann: næsti leikur, úrslit, vallarkort og veður.</p>
+<span class="note">Bara fyrir liðið</span>
+</div>
+</article>
+
+<article class="card">
+<img src="img/leikir.jpg" width="1200" height="559" loading="lazy" alt="Talnaland, stærðfræðileikir á spjaldtölvu við hlið litríkra kubba">
+<div class="body">
+<div class="top"><h3>Leikir</h3><span class="pill closed">Lokað</span></div>
+<p>Lærileikir sem ég smíða fyrir stelpurnar mínar.</p>
+<span class="note">Bara fyrir fjölskylduna</span>
+</div>
+</article>
+
+<article class="card">
+<img src="img/heima.jpg" width="1200" height="572" loading="lazy" alt="Heima á spjaldtölvu við hlið blómavasa og lítils tréhúss">
+<div class="body">
+<div class="top"><h3>Heima</h3><span class="pill closed">Lokað</span></div>
+<p>Fjölskylduskipulagið okkar á einum stað.</p>
+<span class="note">Bara fyrir fjölskylduna</span>
+</div>
+</article>
+
+<article class="card">
+<img src="img/uppgjor.jpg" width="1200" height="559" loading="lazy" alt="Einfalt súlurit á spjaldtölvu við hlið minnisblokkar og myntar">
+<div class="body">
+<div class="top"><h3>Uppgjör</h3><span class="pill closed">Lokað</span></div>
+<p>Heimilisbókhaldið okkar, einfalt og á íslensku.</p>
+<span class="note">Bara fyrir fjölskylduna</span>
+</div>
+</article>
+
+<article class="card">
+<img src="img/krakkatimi.jpg" width="1200" height="559" loading="lazy" alt="Tímavaki fyrir morgunrútínu á spjaldtölvu">
+<div class="body">
+<div class="top"><h3>KrakkaTími</h3><span class="pill closed">Lokað</span></div>
+<p>Myndrænn tímamælir fyrir rútínur barnanna.</p>
+<span class="note">Bara fyrir fjölskylduna</span>
+</div>
+</article>
+
+</div>
+</main>
+
+<footer>
+<h2>Hafðu samband</h2>
+<p>Ertu með hugmynd, ábendingu eða langar þig að nota eitthvað af þessu? Sendu mér línu.</p>
+<a class="mail" id="mail" href="#">Sýna netfang</a>
+</footer>
+
+</div>
+</div>
+<script>
+(function(){var u='hallo',d='eydisaegis'+'.'+'com',a=document.getElementById('mail');a.textContent=u+'@'+d;a.href='mai'+'lto:'+u+'@'+d;})();
+</script>
+</body>
+</html>
